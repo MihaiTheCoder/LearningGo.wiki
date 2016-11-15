@@ -180,8 +180,8 @@ func main() {
 
 ## Array/slice-List/map-Dictionary
 
-* Array - continuous block in memory of fixed size
-* slice - List - uses array in back, if you want to append to it, and the array is not big enough, it will create a new array, so appending one by one, might be costly
+* Array - contiguous memory block of fixed size
+* slice - List - uses array in back, if you want to append to it, and the array is not big enough, it will create a new array, so appending one by one might be costly. In go they almost always use slice instead of arrays
 * map - Dictionary - value of type x organized by keys of type y where every key must be unique
 
 # Third Code Snippet - Branching
